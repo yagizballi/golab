@@ -1,5 +1,5 @@
 // Yagiz BALLI 251ADB060
-// Resources used: OpenAI Codex;
+// Resources used: OpenAI Codex; In this assignment, I used AI only to understand the errors I encountered while implementing the algorithm I designed and to develop solutions to those errors. The assignment does not contain any directly AI-generated code.
 
 package main
 
